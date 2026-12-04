@@ -2113,7 +2113,7 @@
     react-fast-compare "^3.2.2"
     tabbable "^6.2.0"
 
-"@carbon/styles@^1.98.0":
+"@carbon/styles@1.98.0", "@carbon/styles@^1.98.0":
   version "1.98.0"
   resolved "https://registry.yarnpkg.com/@carbon/styles/-/styles-1.98.0.tgz#3f3edc8585c7a14e28bd28f970b23469de99b50e"
   integrity sha512-LS+xhPhOFWApG7NpK8cC1aTC5vWLqFZ+aMM+P+SIW+12iiUECOYs8Mx27JjM8OVTk1G8o5ahc74/TkMte+gWhQ==
