@@ -186,7 +186,11 @@ export default [
 
           // Sass components
           {
-            src: ['src/components/**/*.scss', '!src/components/**/*.story.scss'],
+            src: [
+              'src/components/**/*.scss',
+              '!src/components/**/*.story.scss',
+              '!src/components/**/storyFiles/**',
+            ],
             dest: ['lib/scss', 'scss'],
           },
           // react-resizable
