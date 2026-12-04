@@ -79,7 +79,9 @@ module.exports = {
     // Define our desired scss/css rule
     config.module.rules.push({
       test: /\.s?css$/,
-      exclude: [/coverage/, /monaco-editor/],
+      // mapbox-gl.css is plain CSS handled by Storybook's default css rule; running it through
+      // this rule too would process the already-compiled JS output as CSS and fail.
+      exclude: [/coverage/, /monaco-editor/, /node_modules[\\/]mapbox-gl/],
       sideEffects: true,
       use: [
         // Creates `style` nodes from JS strings
