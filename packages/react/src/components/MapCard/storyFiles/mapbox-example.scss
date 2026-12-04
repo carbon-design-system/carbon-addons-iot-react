@@ -1,6 +1,6 @@
 @use '../../../globals/vars' as *;
-// Without this external style the logo and attribution texts won't be correctly displayed
-@import url('https://api.mapbox.com/mapbox-gl-js/v2.2.0/mapbox-gl.css');
+// Storybook-only styles. mapbox-gl.css is imported from the local `mapbox-gl` package in
+// .storybook/Container.js. Never @import a remote URL here: this folder must not be part of src/styles.scss.
 
 .#{$iot-prefix}--map {
   .mapboxgl-canvas-container {
